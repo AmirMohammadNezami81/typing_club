@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOME</title>
+  <link rel="stylesheet" href="../public/css/home.css">
+  <link rel="icon" type="image/png" href="../favicon.png">
+</head>
+<body>
+  <!-- clear local storage button -->
+  <img class="clear-local-storage" src="../public/images/storage_50px.png">
+  <!-- typendless back button -->
+  <img class="typendless-back-btn" src="../public/images/Go Back_50px.png">
+  <!-- loading-site -->
+  <div class="loading-site">
+    <div class="loading-progress-bar"></div>
+  </div>
+  <!-- popup menu -->
+  <div class="header-menu-popup">
+    <div class="lessons-button">
+      <img class="menu-popup-icon lessons-image" src="../public/images/flashcards_50px.png">
+    </div>
+    <div class="profile-button">
+      <img class="menu-popup-icon profile-image" src="../public/images/male_user_50px.png">
+    </div>
+    <div class="typendless-button">
+      <img class="menu-popup-icon typendless-image" src="../public/images/type_50px.png">
+    </div>
+  </div>
+  <!-- login form popup -->
+  <div class="wrapper-form">
+    <div class="login-form">
+      <div class="form-top-bar">
+        <img class="close-form" src="../public/images/close_208px.png">
+      </div>
+      <div class="show-form-ctn">
+        <div class="show-login-form show-form-selected">LOGIN</div>
+        <div class="show-register-form">REGISTER</div>
+      </div>
+      <div class="form-ipt-ctn">
+        <p>Username</p>
+        <input class="form-ipt" type="text">
+      </div>
+      <div class="form-ipt-ctn">
+        <p>Password</p>
+        <input class="form-ipt" type="password">
+      </div>
+      <div class="form-options-ctn">
+        <label class="checkbox-ctn">
+          <input type="checkbox">
+          <span class="custom-checkbox"></span>
+          Remember me
+        </label>
+        <a class="forget-password" href="#">Forget password?</a>
+      </div>
+      <div class="form-submit-ctn">
+        <button>LOGIN</button>
+      </div>
+    </div>
+  </div>
+  <!-- history -->
+  <div class="history-ctn">
+    <div class="history-header">
+      <div class="history-left"></div>
+      <div class="history-middle">HISTORY</div>
+      <div class="history-right">
+        <img class="history-collapse-icon" src="../public/images/collapse_arrow_208px.png">
+      </div>
+    </div>
+    <div class="history-box">
+      <div>
+        <div class="history-title">Duration</div>
+        <div class="history-duration">02:03</div>
+      </div>
+      <div>
+        <div class="history-title">Speed</div>
+        <div class="history-speed">700 WPM</div>
+      </div>
+      <div>
+        <div class="history-title">Accuracy</div>
+        <div class="history-accuracy">98%</div>
+      </div>
+    </div>
+    <div class="history-box">
+      <div>
+        <div class="history-title">Duration</div>
+        <div class="history-duration">02:03</div>
+      </div>
+      <div>
+        <div class="history-title">Speed</div>
+        <div class="history-speed">70 WPM</div>
+      </div>
+      <div>
+        <div class="history-title">Accuracy</div>
+        <div class="history-accuracy">98%</div>
+      </div>
+    </div>
+    <div class="history-box">
+      <div>
+        <div class="history-title">Duration</div>
+        <div class="history-duration">02:03</div>
+      </div>
+      <div>
+        <div class="history-title">Speed</div>
+        <div class="history-speed">70 WPM</div>
+      </div>
+      <div>
+        <div class="history-title">Accuracy</div>
+        <div class="history-accuracy">98%</div>
+      </div>
+    </div>
+  </div>
+  <!-- popup message -->
+  <div class="popup-message-ctn popup-message-success">
+    <div class="popup-message">
+      <img class="close-popup" src="../public/images/close_50px.png">
+      <div class="message">Daily goal completed!</div>
+    </div>
+  </div>
+  <!-- daily goal pinned -->
+  <div class="daily-goal-pinned none">
+    <div class="daily-goal-bar-filled"></div>
+  </div>
+  <!-- header -->
+  <div class="header">
+    <div class="ls-header">
+      <img class="login-btn" src="../public/images/login_50px.png">
+    </div>
+    <div class="m-header">
+      <h1 class="site-title">Typing Club</h1>
+    </div>
+    <div class="rs-header">
+      <img class="dark-mode-btn" src="../public/images/clouds_500px.png">
+      <img class="header-menu-icon" src="../public/images/xbox_menu_50px.png">
+    </div>
+  </div>
+  <!-- welcome section -->
+  <div class="welcome-ctn">
+    <div class="welcome-monitor-border">
+      <p class="welcome-monitor"></p>
+    </div>
+    <div class="welcome-keyboard">
+      <div class="rows">
+        <div class="backtick key">`</div>
+        <div class="one key">1</div>
+        <div class="two key">2</div>
+        <div class="three key">3</div>
+        <div class="four key">4</div>
+        <div class="five key">5</div>
+        <div class="six key">6</div>
+        <div class="seven key">7</div>
+        <div class="eight key">8</div>
+        <div class="nine key">9</div>
+        <div class="zero key">0</div>
+        <div class="minus key">-</div>
+        <div class="equal key">=</div>
+        <div class="backspace key backspace right-key center-key">Backspace</div>
+      </div>
+      <div class="rows">
+        <div class="tab key tab center-key">Tab</div>
+        <div class="q key key-row-2">Q</div>
+        <div class="w key key-row-2">W</div>
+        <div class="e key key-row-2">E</div>
+        <div class="r key key-row-2">R</div>
+        <div class="t key key-row-2">T</div>
+        <div class="y key key-row-2">Y</div>
+        <div class="u key key-row-2">U</div>
+        <div class="i key key-row-2">I</div>
+        <div class="o key key-row-2">O</div>
+        <div class="p key key-row-2">P</div>
+        <div class="open-square-bracket key key-row-2">[</div>
+        <div class="close-square-bracket key key-row-2">]</div>
+        <div class="back-slash key">\</div>
+      </div>
+      <div class="rows">
+        <div class="capslock key capslock center-key">CapsLk</div>
+        <div class="a key">A</div>
+        <div class="s key">S</div>
+        <div class="d key">D</div>
+        <div class="f key">F</div>
+        <div class="g key">G</div>
+        <div class="h key">H</div>
+        <div class="j key">J</div>
+        <div class="k key">K</div>
+        <div class="l key">L</div>
+        <div class="semicolon key">;</div>
+        <div class="single-qoutation key">'</div>
+        <div class="enter key right-key center-key">Enter</div>
+      </div>
+      <div class="rows">
+        <div class="l-shift key center-key">Shift</div>
+        <div class="z key">Z</div>
+        <div class="x key">X</div>
+        <div class="c key">C</div>
+        <div class="v key">V</div>
+        <div class="b key">B</div>
+        <div class="n key">N</div>
+        <div class="m key">M</div>
+        <div class="comma key">,</div>
+        <div class="dot key">.</div>
+        <div class="forward-slash key">/</div>
+        <div class="up-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="r-shift key right-key center-key">Shift</div>
+      </div>
+      <div class="rows">
+        <div class="l-ctrl key center-key">Ctrl</div>
+        <div class="fn key center-key">Fn</div>
+        <div class="windows key windows-key-ctn">
+          <img class="windows-key" src="../public/images/windows8_208px.png">
+        </div>
+        <div class="l-alt key center-key">Alt</div>
+        <div class="space key space center-key">Space</div>
+        <div class="r-alt key center-key">Alt</div>
+        <div class="left-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="down-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="right-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="r-ctrl key center-key right-key">Ctrl</div>
+      </div>
+    </div>
+  </div>
+  <!-- lessons section -->
+  <div class="lesson-ctn">
+    <div>LESSONS</div>
+    <div class="lesson-bottom">
+      <div>
+        <div class="lesson-part-js selected-lesson">EAZY</div>
+        <div class="lesson-part-js">NORMAL</div>
+        <div class="lesson-part-js">HARD</div>
+      </div>
+      <div class="lesson-section"></div>
+    </div>
+  </div>
+  <div class="profile-ctn">
+    <div class="profile">
+      <div>PROFILE</div>
+      <div class="profile-main">
+        <div>
+          <div class="profile-box">
+            <div class="profile-list">
+              <button class="profile-list-cancel-btn">Cancel</button>
+              <button class="profile-list-save-btn">Save</button>
+              <img class="profile-list-pic" src="../public/images/profile_pic_16.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_03.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_04.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_05.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_06.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_07.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_08.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_09.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_10.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_11.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_12.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_13.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_14.jpg">
+              <img class="profile-list-pic" src="../public/images/profile_pic_15.jpg">
+            </div>
+            <div class="profile-pic-ctn">
+              <img class="profile-pic" src="../public/images/profile_pic_16.jpg">
+              <img class="edit-icon" src="../public/images/edit_40px.png">
+            </div>
+            <div class="username">AmirMohammad</div>
+            <input class="edit-username-input none" type="text" value="AmirMohammad" maxlength="16">
+          </div>
+          <div class="logout-ctn">
+            <img class="logout-pic" src="../public/images/logout_40px.png">
+          </div>
+        </div>
+        <div class="bio-ctn">
+          <div>BIO</div>
+          <div>
+            <div class="edit-bio-ctn">
+              <img class="edit-bio-icon" src="../public/images/edit_40px.png">
+            </div>
+            <div class="bio">Hard work always pays off!</div>
+            <textarea class="edit-bio-input none" rows="3" maxlength="90">Hard work always pays off!</textarea>
+          </div>
+        </div>
+      </div>
+      <div class="stars-ctn">
+        <div>
+          <div>Stars</div>
+          <div class="stars">
+            <div class="stars-earned">358</div>/<div class="total-stars">500</div>
+          </div>
+        </div>
+        <div class="stars-bar">
+          <div class="stars-bar-filled"></div>
+        </div>
+      </div>
+      <div class="avg-speed-ctn">
+        <div>Avg Speed</div>
+        <div class="avg-speed">100 WPM</div>
+      </div>
+      <div class="avg-accuracy-ctn">
+        <div>Avg Accuracy</div>
+        <div class="avg-accuracy">100%</div>
+      </div>
+    </div>
+    <div class="reports-ctn">
+      <div class="reports">REPORTS</div>
+      <div class="daily-goal-ctn">
+        <div class="daily-goal-top">
+          <div>Daily Goal</div>
+          <div class="daily-goal-timer-ctn">
+            <input class="daily-goal-timer" type="number" value="15">
+            <span>Min</span>
+          </div>
+          <div>
+            <img class="pin-daily-goal" src="../public/images/pin_50px.png">
+          </div>
+        </div>
+        <div class="daily-goal-bar">
+          <div class="daily-goal-filled"></div>
+        </div>
+      </div>
+      <div class="days-diagram-ctn">
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="6">
+              <span class="diagram-text none avg-speed-diagram" data-index="6">100</span>
+              <span class="diagram-text none" data-index="6">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="6">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="6">100</span>
+              <span class="diagram-text none" data-index="6">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="6">26 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="5">
+              <span class="diagram-text none avg-speed-diagram" data-index="5">100</span>
+              <span class="diagram-text none" data-index="5">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="5">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="5">100</span>
+              <span class="diagram-text none" data-index="5">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="5">27 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="4">
+              <span class="diagram-text none avg-speed-diagram" data-index="4">100</span>
+              <span class="diagram-text none" data-index="4">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="4">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="4">100</span>
+              <span class="diagram-text none" data-index="4">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="4">28 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="3">
+              <span class="diagram-text none avg-speed-diagram" data-index="3">100</span>
+              <span class="diagram-text none" data-index="3">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="3">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="3">100</span>
+              <span class="diagram-text none" data-index="3">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="3">29 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="2">
+              <span class="diagram-text none avg-speed-diagram" data-index="2">100</span>
+              <span class="diagram-text none" data-index="2">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="2">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="2">100</span>
+              <span class="diagram-text none" data-index="2">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="2">30 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="1">
+              <span class="diagram-text none avg-speed-diagram" data-index="1">100</span>
+              <span class="diagram-text none" data-index="1">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="1">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="1">100</span>
+              <span class="diagram-text none" data-index="1">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="1">31 May</div>
+        </div>
+        <div>
+          <div class="diagram-wall-ctn">
+            <div class="diagram-wall-speed" data-index="0">
+              <span class="diagram-text none avg-speed-diagram" data-index="0">100</span>
+              <span class="diagram-text none" data-index="0">WPM</span>
+            </div>
+            <div class="diagram-wall-accuracy" data-index="0">
+              <span class="diagram-text none avg-accuracy-diagram" data-index="0">100</span>
+              <span class="diagram-text none" data-index="0">%</span>
+            </div>
+          </div>
+          <div class="diagram-day" data-index="0">Today</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="type-ctn">
+    <div class="left-menu">
+      <div class="time-ctn">
+        <img class="time-toggle" src="../public/images/timer_50px.png">
+        <input class="time-input-js" type="number" value="120">
+        <div>Seconds</div>
+      </div>
+      <img class="restart restart-js" src="../public/images/restart_50px.png">
+    </div>
+    <div class="middle-menu">
+      <div>TYPENDLESS</div>
+    </div>
+    <div class="right-menu">
+      <div class="choose-text">
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+        <div class="choose-text-box">a</div>
+      </div>
+      <img class="text-toggle" src="../public/images/text_color_50px.png">
+      <img class="stats-toggle" src="../public/images/statistics_filled_50px.png">
+      <img class="keyboard-toggle" src="../public/images/keyboard_filled_50px.png">
+      <img class="dark-mode" src="../public/images/clouds_500px.png">
+    </div>
+    <div class="screen" tabindex="0">
+      <div class="screen-row-1"></div>
+      <div class="screen-row-2"></div>
+      <div class="screen-row-3"></div>
+    </div>  
+    <div class="stats">
+      <div class="accuracy-ctn">
+        <div>ACCURACY</div>
+        <div class="accuracy">0%</div>
+      </div>
+      <div class="timer timer-js">02:00</div>
+      <div class="speed-ctn">
+        <div>SPEED</div>
+        <div class="speed">0 WPM</div>
+      </div>
+    </div>
+    <div class="keyboard">
+      <div class="rows">
+        <div class="backtick key">`</div>
+        <div class="one key">1</div>
+        <div class="two key">2</div>
+        <div class="three key">3</div>
+        <div class="four key">4</div>
+        <div class="five key">5</div>
+        <div class="six key">6</div>
+        <div class="seven key">7</div>
+        <div class="eight key">8</div>
+        <div class="nine key">9</div>
+        <div class="zero key">0</div>
+        <div class="minus key">-</div>
+        <div class="equal key">=</div>
+        <div class="backspace key backspace right-key center-key">Backspace</div>
+      </div>
+      <div class="rows">
+        <div class="tab key tab center-key">Tab</div>
+        <div class="q key key-row-2">Q</div>
+        <div class="w key key-row-2">W</div>
+        <div class="e key key-row-2">E</div>
+        <div class="r key key-row-2">R</div>
+        <div class="t key key-row-2">T</div>
+        <div class="y key key-row-2">Y</div>
+        <div class="u key key-row-2">U</div>
+        <div class="i key key-row-2">I</div>
+        <div class="o key key-row-2">O</div>
+        <div class="p key key-row-2">P</div>
+        <div class="open-square-bracket key key-row-2">[</div>
+        <div class="close-square-bracket key key-row-2">]</div>
+        <div class="back-slash key">\</div>
+      </div>
+      <div class="rows">
+        <div class="capslock key capslock center-key">CapsLk</div>
+        <div class="a key">A</div>
+        <div class="s key">S</div>
+        <div class="d key">D</div>
+        <div class="f key">F</div>
+        <div class="g key">G</div>
+        <div class="h key">H</div>
+        <div class="j key">J</div>
+        <div class="k key">K</div>
+        <div class="l key">L</div>
+        <div class="semicolon key">;</div>
+        <div class="single-qoutation key">'</div>
+        <div class="enter key right-key center-key">Enter</div>
+      </div>
+      <div class="rows">
+        <div class="l-shift key center-key">Shift</div>
+        <div class="z key">Z</div>
+        <div class="x key">X</div>
+        <div class="c key">C</div>
+        <div class="v key">V</div>
+        <div class="b key">B</div>
+        <div class="n key">N</div>
+        <div class="m key">M</div>
+        <div class="comma key">,</div>
+        <div class="dot key">.</div>
+        <div class="forward-slash key">/</div>
+        <div class="up-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="r-shift key right-key center-key">Shift</div>
+      </div>
+      <div class="rows">
+        <div class="l-ctrl key center-key">Ctrl</div>
+        <div class="fn key center-key">Fn</div>
+        <div class="windows key windows-key-ctn">
+          <img class="windows-key" src="../public/images/windows8_208px.png">
+        </div>
+        <div class="l-alt key center-key">Alt</div>
+        <div class="space key space center-key">Space</div>
+        <div class="r-alt key center-key">Alt</div>
+        <div class="left-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="down-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="right-arrow key arrow-key-ctn">
+          <img class="arrow-key" src="../public/images/arrow_500px.png">
+        </div>
+        <div class="r-ctrl key center-key right-key">Ctrl</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="footer-leftside">
+      <div>
+        <img class="social-icon telegram-icon" src="../public/images/telegram_app_40px.png">
+        <div class="link">@TypingClub</div>
+      </div>
+      <div>
+        <img class="social-icon gmail-icon" src="../public/images/Gmail logo_40px.png">
+        <div class="link">typingclub@gmail.com</div>
+      </div>
+      <div>
+        <img class="social-icon whatsapp-icon" src="../public/images/whatsapp_40px.png">
+        <div class="link">@TypingClub</div>
+      </div>
+      <div>
+        <img class="social-icon facebook-icon" src="../public/images/facebook_40px.png">
+        <div class="link">TypingClub</div>
+      </div>
+    </div>
+    <div class="footer-middle">
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+      <a href="#">#Type</a>
+    </div>
+    <div class="footer-rightside">
+      <div class="description">
+        Welcome to TypingClub, your free online platform for improving typing speed and accuracy. Whether you're a beginner learning finger placement or an experienced typist aiming for 100+ WPM, our interactive exercises and real-time feedback help you track progress. Start typing today and turn every keystroke into measurable improvement.
+      </div>
+      <div>
+        <div class="policy">
+          <a class="link" href="#">Privacy Policy</a>
+          <a class="link" href="#">Terms of Service</a>
+          <a class="link" href="#">Contact Us</a>
+        </div>
+        <div class="company">
+          © 2026 CodeKesh Rising
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="../public/js/home.js"></script>
+  <script type="module" src="../public/js/typendless.js"></script>
+</body>
+</html>

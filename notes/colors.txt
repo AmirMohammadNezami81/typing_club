@@ -1,0 +1,20 @@
+#0b462a, #0f422a
+#147045, #1b6c46, #207f53
+#129c61, #2b9563, #16b168, #3cab70, #23c77b, #3cd68e, 
+#2dff9d, #3efea4, #5fffb4, #1dff96, #1fff9e, #43ffa7, #1dff96, #3efea4, #3efea4, #1fff9e
+#99ffcf
+#000000, #232323,
+#929292, #808080,
+#a9a9a9
+#d3d3d3, #dbdbdb, #e0e0e0 #deffee, #eaeaea, #dcdcdc, #e0e0e0
+#faff6f, #ffff79, #ff5757, #6cffa5, #1dff96
+#99ffcf, #ff5959
+shadow
+#00000027, #0000002a, #0000004a, #0000004d, #00000035, #000000c3
+#1b6c4639
+#292929, #282828, #2a2a2a
+#666666
+#cfcfcf, #cacaca, #c4c4c4
+
+text shadow
+#373737, #3c3c3c
